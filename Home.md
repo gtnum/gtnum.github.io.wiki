@@ -709,7 +709,7 @@ Compte tenu de la difficulté d'exercer les droits voisins de manière individue
 
 <td style="border-top: none; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: none; padding-top: 0cm; padding-bottom: 0.1cm; padding-left: 0.1cm; padding-right: 0cm" width="174">
 
-« _la personne qui représente, chante, récite, déclame, joue ou exécute de toute autre manière une œuvre littéraire ou artistique, un numéro de variétés, de cirque ou de marionnettes_<sup>_[<sup>12</sup>](#sdfootnote12sym)_</sup> ».
+« _la personne qui représente, chante, récite, déclame, joue ou exécute de toute autre manière une œuvre littéraire ou artistique, un numéro de variétés, de cirque ou de marionnettes_<sup>_[<sup>12</sup>](wiki#sdfootnote12sym)_</sup> ».
 
 </td>
 
@@ -2981,7 +2981,7 @@ La loi prévoit expressément que le droit des dessinset modèles ne s'applique 
 
 <div id="sdfootnote12">
 
-[12](#sdfootnote12anc) Article L. 212-1 du CPI
+[12](wiki#sdfootnote12anc) Article L. 212-1 du CPI
 
 </div>
 
