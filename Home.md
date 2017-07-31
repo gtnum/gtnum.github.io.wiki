@@ -1115,7 +1115,7 @@ Attribution automatique à l’employeur des droits patrimoniaux attachés à la
 
 <td style="border-top: none; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: none; padding-top: 0cm; padding-bottom: 0.1cm; padding-left: 0.1cm; padding-right: 0cm" width="128">
 
-L'employeur du salarié auteur.
+<a href="#employeur"><sup>1</sup></a>L'employeur du salarié auteur.
 
 </td>
 
