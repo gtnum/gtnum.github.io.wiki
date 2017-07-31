@@ -29,23 +29,27 @@ Annexe 1 : le calcul de la durée des droits
 
 Annexe 2 : synthese des sources a consulter par type de contenu culturel pour retrouver les titulaires de droits
 
-Annexe 3 : **<span style="font-weight: normal">liste des organismes de gestion collective français</span>**
+Annexe 3 : liste des organismes de gestion collective français
 
-**<span style="font-weight: normal">Fiche photographie</span>**
+* **<span style="font-weight: normal">Fiche photographie</span>**
 
-**<span style="font-weight: normal">Fiche musique</span>**
+* **<span style="font-weight: normal">Fiche musique</span>**
 
-**<span style="font-weight: normal">Fiche presse</span>**
+* **<span style="font-weight: normal">Fiche presse</span>**
 
-**<span style="font-weight: normal">Fiche œuvres de l'écrit</span>**
+* **<span style="font-weight: normal">Fiche œuvres de l'écrit</span>**
 
-**<span style="font-weight: normal">Fiche œuvres audiovisuelles</span>**
+* **<span style="font-weight: normal">Fiche œuvres audiovisuelles</span>**
 
-**<span style="font-weight: normal">Fiche métadonnées</span>**
+* **<span style="font-weight: normal">Fiche métadonnées</span>**
 
-**<span style="font-weight: normal">Fiche</span>** **<span style="font-weight: normal">droit d'auteur des agents publics</span>**
+* **<span style="font-weight: normal">Fiche</span>** **<span style="font-weight: normal">droit d'auteur des agents publics</span>**
 
-**<span style="font-weight: normal">Fiches les questions de propriété industrielle</span>**
+* **<span style="font-weight: normal">Fiches les questions de propriété industrielle</span>**
+
+
+***
+
 
 **II. Principes fondamentaux de la propriété littéraire et artistique communs à l'ensemble des champs culturels**
 
@@ -55,7 +59,7 @@ Annexe 3 : **<span style="font-weight: normal">liste des organismes de gestion c
 
 Le droit d'auteur protège les « œuvres de l'esprit », c'est-à-dire toute création humaine qui réunit les deux conditions exigées : une forme et une originalité. La loi liste par ailleurs des critères qui sont indifférents par rapport à la protection.
 
-*   **2 conditions pour qu'une œuvre soit protégée**
+**2 conditions pour qu'une œuvre soit protégée**
 
 <table width="417" cellspacing="0" cellpadding="2"><colgroup><col width="89"> </colgroup> <colgroup> <col width="169"> </colgroup> <colgroup><col width="145"> <col width="2820"></colgroup> 
 
@@ -131,7 +135,7 @@ Deux peintures qui portent sur le même sujet peuvent être originales c’est-�
 
 <td colspan="3" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding: 0cm" width="411">
 
-*   **4 critères n'entrant pas en compte pour la protection**
+**4 critères n'entrant pas en compte pour la protection**
 
 </td>
 
